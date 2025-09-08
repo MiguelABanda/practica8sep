@@ -1,0 +1,46 @@
+#s9 div:first-child {
+    background-color:  antiquewhite;
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    padding: 3px;
+    box-sizing:  border-box;
+}
+
+#s9 div:last-child {
+    background-color: rgb(67, 188, 67);
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    padding: 3px;
+    box-sizing: content-box;
+}
+#s10 span:first-child {
+    background-color:  violet;
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+}
+
+#s10 span:last-child {
+    background-color:  lightblue;
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+}
+
+#s11 p{
+    font-size: 32px;
+    background-color: gray;
+    border: 0.5em solid blue;
+    padding: 1rem;
+
+}
+
+#s12 {
+    background-color: #FCB53B;
+    background-color: hsl(240, 50%, 50%);
+    border: 1px solid blue;
+    height: 100vh;
+    width: 50vw;
+}
